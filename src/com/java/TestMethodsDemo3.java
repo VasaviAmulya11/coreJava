@@ -3,7 +3,9 @@ package com.java;
 import java.util.Scanner;
 public class TestMethodsDemo3 {
 
-	void main(String[] args) {
+	public static void main(String[] args) {
+		TestMethodsDemo3 g1=new TestMethodsDemo3();
+		 
 		System.out.println("main method started ");
 		Scanner sc = new Scanner(System.in);
 		System.out.println("Enter your age : ");
@@ -21,11 +23,11 @@ public class TestMethodsDemo3 {
 		double weight = sc.nextDouble();
 
 		System.out.println("Enter your Gender ");
-		char gen = sc.next().charAt(0);// Method Chaining
-		genderInfo(gen);
-		getFullName(fn, ln);
-		getAge(age);
-		heightAndWeightInfo(height, weight);
+		char gen = sc.next().charAt(0);
+	   g1.genderInfo(gen);
+		g1.getFullName(fn, ln);
+		g1.getAge(age);
+		g1.heightAndWeightInfo(height, weight);
         sc.close();
 		System.out.println("main method ended ");
 
