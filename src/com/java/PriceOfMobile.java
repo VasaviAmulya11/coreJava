@@ -6,7 +6,7 @@ public class PriceOfMobile {
 		int mobileprice=15000;
 		long Bankbalance=50000000000L;
 		float gst=(mobileprice*18.5f)/100;
-		System.out.println("gts amount"+gst);
+		System.out.println("gts amount:"+gst);
 		
 		double discount=12.5;
 		double gstd=(mobileprice*discount)/100;
