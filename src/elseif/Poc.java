@@ -16,12 +16,12 @@ public class Poc {
 			String category = sc.next();
 
 		switch (category) {
+		
 		case "veg" -> {
-
+			String vyn = "";
 			double vegTotalbill = 0;
 			do {
 				System.out.println("enter veg items:");
-				String vyn = "";
 				String items = sc.next();
 
 				switch (items) {
